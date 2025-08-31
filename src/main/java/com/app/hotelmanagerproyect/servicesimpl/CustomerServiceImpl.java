@@ -22,7 +22,7 @@ public class CustomerServiceImpl implements CustomerService {
     private Customer findEmployeeOrThrow(Long customerID) {
         return customerRepository.findById(customerID)
                 .orElseThrow(() -> new ResourceNotFoundException(
-                        "Employee with ID: " + customerID + " not found"));
+                        "Employee with id: " + customerID + " not found"));
     }
 
     @Override
